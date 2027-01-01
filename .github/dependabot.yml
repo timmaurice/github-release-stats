@@ -13,6 +13,14 @@ updates:
       - dependency-name: 'sass'
         update-types:
           - 'version-update:semver-major'
+      # typescript-eslint does not support TypeScript 7 yet, so the lint step crashes.
+      - dependency-name: 'typescript'
+        update-types:
+          - 'version-update:semver-major'
+    groups:
+      npm-dependencies:
+        patterns:
+          - '*'
 
   - package-ecosystem: 'github-actions'
     directory: '/'
